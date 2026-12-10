@@ -35,3 +35,7 @@ The translated text is displayed on the screen.
 
 ## Platform
 Google Colab / Python
+
+##Live demo
+Your site is live at https://ryakalaalekhya-alt.github.io/Transition-tool.ipynb/
+
